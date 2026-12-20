@@ -1,0 +1,7 @@
+Scaled_*.tdms
+Scaled_*.tdms_index
+__pycache__/
+*.pyc
+.DS_Store
+Raw_*.tdms
+Raw_*.tdms_index
