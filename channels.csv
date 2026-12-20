@@ -1,0 +1,11 @@
+channel,output_name,daq_channel,sensor,input_range,output_range,unit,scale,offset,notes
+OPT,OPT_scaled,cDAQ1Mod1/ai0,PT; likely oxidizer (N2O) tank: reads ~48 bar at rest,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+LFPT,LFPT_scaled,cDAQ1Mod1/ai1,PT; expansion of name not documented,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+M1,M1_scaled,cDAQ1Mod1/ai2,PT; location not documented,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+M2,M2_scaled,cDAQ1Mod1/ai3,PT; location not documented,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+IPT,IPT_scaled,cDAQ1Mod1/ai4,Injector PT,0-10 V,0-100,bar,10,0,Reads ~0 in every checked run (see README); TODO confirm against sensor datasheet
+EPT,EPT_scaled,cDAQ1Mod1/ai5,PT; likely chamber pressure: peaks ~17.8 bar in the 2026-04-10 hotfire runs,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+PUPT,PUPT_scaled,cDAQ1Mod1/ai6,PT; expansion of name not documented,0-10 V,0-100,bar,10,0,Range and unit inferred from data; TODO confirm against sensor datasheet
+SINK,Sink_scaled,cDAQ1Mod1/ai7,Not documented,V,V,V,1,0,Passed through unscaled (raw volts) as in the original script
+T1,T1_scaled,cDAQ1Mod2/ai0,Temperature transmitter 1,4-20 mA,-40 to 60,degC,6250,-65,T = I*6250 - 65 with I in A: 4 mA -> -40 C and 20 mA -> 60 C
+T2,T2_scaled,cDAQ1Mod2/ai1,Temperature transmitter 2,4-20 mA,-40 to 60,degC,6250,-65,T = I*6250 - 65 with I in A: 4 mA -> -40 C and 20 mA -> 60 C
