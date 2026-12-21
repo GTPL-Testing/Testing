@@ -19,7 +19,7 @@ downloading every file, use `GIT_LFS_SKIP_SMUDGE=1 git clone ...` and then
 | `04042026/` | 2026-04-04 single short run. |
 | `04102026/` | 2026-04-10 test day, including the hotfire runs. |
 | `04172026/` | 2026-04-17 test day. |
-| `stand-logs/` | CSVs written by the Python stand controller (`lander/ground/stand/legacy-python`) during the spring 2026 tests: time in seconds and the commanded valve positions (and load-cell readings where logged), one file per run. Names give the date (M-D, 2026) and the valve settings. Moved here from the controller's `data_logs/` folder so all test data lives in this repo. |
+| `stand-logs/` | CSVs written by the Python stand controller (`lander/ground/stand/python`) during the spring 2026 tests: time in seconds and the commanded valve positions (and load-cell readings where logged), one file per run. Names give the date (M-D, 2026) and the valve settings. Moved here from the controller's `data_logs/` folder so all test data lives in this repo. |
 
 ## Test days
 
